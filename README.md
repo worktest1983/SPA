@@ -2,6 +2,28 @@
 
 **A Nordic Minimalist Hotel Website Design & Development Project**
 
+[![Website](https://img.shields.io/badge/Website-Live%20Demo-8FA99B?style=flat-square)](https://worktest1983.github.io/SPA/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+---
+
+## 📌 目錄（Table of Contents）
+
+- [01｜專案簡介](#01--專案簡介project-overview)
+- [02｜專案目標](#02--專案目標project-objectives)
+- [03｜設計理念](#03--設計理念design-concept)
+- [04｜網站架構](#04--網站架構website-structure)
+- [05｜開發技術](#05--開發技術technologies)
+- [06｜專案目錄結構](#06--專案目錄結構project-structure)
+- [07｜開發重點](#07--開發重點key-features)
+- [08｜專題成果](#08--專題成果project-result)
+- [09｜線上作品展示](#09--線上作品展示live-demo)
+
+---
+
 ## 01｜專案簡介（Project Overview）
 
 本專題以精品飯店品牌 **SU Hotel** 為核心，規劃並開發一套具有品牌識別性與使用者體驗導向的一頁式形象網站（One Page Website）。
@@ -55,15 +77,46 @@
 
 本專題以網頁前端技術進行開發，整合結構、樣式與互動功能，建立完整的響應式網站。
 
-- HTML5：建立語意化網頁結構與內容區塊。
-- CSS3：負責版面配置、視覺樣式、轉場效果及響應式設計。
-- Bootstrap：輔助網格系統與不同裝置的版面適配。
-- JavaScript：實現網頁互動及動態操作。
-- jQuery：簡化 DOM 操作與互動事件處理。
-- WOW.js：搭配捲動觸發動畫，增加頁面動態呈現。
-- GitHub Pages：部署網站並提供線上作品展示。
+| 技術 | 應用說明 |
+|---|---|
+| HTML5 | 建立語意化網頁結構與內容區塊 |
+| CSS3 | 負責版面配置、視覺樣式、轉場效果及響應式設計 |
+| Bootstrap | 輔助網格系統與不同裝置的版面適配 |
+| JavaScript | 實現網頁互動及動態操作 |
+| jQuery | 簡化 DOM 操作與互動事件處理 |
+| WOW.js | 搭配捲動觸發動畫，增加頁面動態呈現 |
+| GitHub Pages | 部署網站並提供線上作品展示 |
 
-## 06｜開發重點（Key Features）
+## 06｜專案目錄結構（Project Structure）
+
+本專案採用模組化的檔案分類概念，將網頁結構、樣式、互動程式及靜態資源分開管理，以提升專案的可讀性、維護性及後續擴充彈性。
+
+```text
+SPA/
+│
+├── index.html              # 網站主要入口
+├── README.md               # 專案說明文件
+│
+├── css/                    # 網站樣式資源
+│   ├── bootstrap.min.css   # Bootstrap 樣式
+│   └── style.css           # 自訂網站樣式
+│
+├── js/                     # JavaScript 程式資源
+│   ├── jquery.min.js       # jQuery 函式庫
+│   ├── bootstrap.min.js    # Bootstrap JavaScript
+│   ├── wow.min.js          # WOW.js 動畫套件
+│   └── main.js             # 自訂互動程式
+│
+├── images/                 # 網站圖片資源
+│   ├── banner/             # 首頁主視覺圖片
+│   ├── rooms/              # 客房情境圖片
+│   ├── gallery/            # 空間與環境展示圖片
+│   └── icons/              # 圖示及其他視覺素材
+│
+└── fonts/                  # 網頁字型資源
+```
+
+## 07｜開發重點（Key Features）
 
 1. **One Page 網站架構：** 將多項網站資訊整合於單一頁面，透過錨點導覽建立連續且直覺的瀏覽體驗。
 2. **RWD 響應式設計：** 使用響應式網格及 CSS 媒體查詢，讓網站能適應不同裝置與螢幕尺寸。
@@ -72,7 +125,7 @@
 5. **互動式元件：** 透過 JavaScript 與 jQuery 強化導覽及頁面操作體驗。
 6. **一致性 UI 設計：** 統一色彩、字體、按鈕與間距規範，維持整體視覺一致性。
 
-## 07｜專題成果（Project Result）
+## 08｜專題成果（Project Result）
 
 透過本次專題，完成 SU Hotel 精品飯店形象網站的規劃、設計與前端開發，將品牌視覺概念轉化為具備實際瀏覽體驗的網頁作品。
 
@@ -80,13 +133,15 @@
 
 本作品展現對網頁視覺設計、資訊架構、使用者介面及前端技術整合的實務應用能力。
 
----
+## 09｜線上作品展示（Live Demo）
 
-## 08｜線上作品展示（Live Demo）
+**Website：**
 
-**Website：** https://worktest1983.github.io/SPA/
+https://worktest1983.github.io/SPA/
 
-**Repository：** GitHub 專案原始碼
+**GitHub Repository：**
+
+請至本專案 GitHub Repository 查看完整原始碼。
 
 ---
 
